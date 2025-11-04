@@ -1,6 +1,6 @@
-module module
+module github.com/cguajardo-imed/go-module
 
-go 1.25.2
+go 1.25.3
 
 require (
 	golang.org/x/mobile v0.0.0-20251021151156-188f512ec823 // indirect
